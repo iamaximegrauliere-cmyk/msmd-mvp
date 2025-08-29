@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --card: 18 24 38;
+}
+
+html, body, #root {
+  height: 100%;
+}
